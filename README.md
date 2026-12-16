@@ -10,7 +10,7 @@ I am actively developing my skills to become an ML Engineer.
 
 ## 🏗️ My Projects (technical assessments, academic and personal)
 
-* **[Courier Shortage Forecasting — Samokat](https://github.com/kantsiber/ecom_test) (technical assessment):** Exploratory data analysis, target variable investigation, problem decomposition using a hybrid Rule-based + ML approach, feature engineering, LightGBM, time-based validation, and hyperparameter optimization with Optuna. Reduced validation WAPE from 23.36% to 17.02%.
+* **[Courier Shortage Forecasting - Samokat](https://github.com/kantsiber/ecom_test) (technical assessment):** Exploratory data analysis, target variable investigation, problem decomposition using a hybrid Rule-based + ML approach, feature engineering, LightGBM, time-based validation, and hyperparameter optimization with Optuna. Reduced validation WAPE from 23.36% to 17.02%.
 
 * **Classical machine learning tasks:** Working with datasets from open Kaggle competitions, covering the full ML cycle from data preprocessing and exploratory analysis to model selection and evaluation.
 
